@@ -79,3 +79,49 @@ You can view your registration details on this page:
 
 Best regards
 Naoe Tatara
+
+# All
+## Reminder of request for reconfirmation and completion of pre-workshop survey for Introduction to Conda for (Data) Scientists workshop:
+
+Dear {first_name},
+
+This is a gentle reminder of reconfirmation of your will to participate in Online Carpentry Pilot workshop "Introduction to Conda for (Data) Scientists", 8th Jan 2021 as we requested you by an email sent on the 4th January.
+
+We would like to kindly ask you to visit the registration link shown at the bottom of this email, press "modify"-button at the top and reconfirm your participation in the event (at the bottom of the "Personal Data" section) by Wednesday 6th 15:00 CET. If you have not written OS to use when you signed-up, please provide this information as well (we will divide individual learners based on OS as much as possible).
+
+If you know that you can NOT attend the workshop, please proactively "withdraw" from the link at the bottom rather than leaving the reconfirmation item "no".
+
+Also, please make sure to complete the pre-workshop survey (https://carpentries.typeform.com/to/wi32rS?slug=2021-01-08-coderefinery-online). Choose "G: Software Carpentry" for Q3.
+
+Again, we do this reconfirmation process due to problems we experienced in other online workshop events earlier.
+
+We will provide Zoom links to only those who re-confirmed their will of participation by the deadline above: Link to the installation-help drop-in is to be sent by another email on the 6th after 15:00 CET, and the workshop link is to be sent late Thursday 7th January with information about breakout room number.
+
+If you have any problems, please feel free to send an email to support@coderefinery.org.
+
+Thank you for your understanding and cooperation in advance.
+
+You can view your registration details on this page: {link}
+
+Best regards Naoe Tatara, workshop host
+
+## Confirmation of reconfirmation
+
+Dear {first_name},
+
+
+We're contacting you because you recently updated the registration information at  {event_title} with "No" at "Reconfirmation" item.
+
+In case you intended to re-confirm your will to participate in the workshop but incorrectly chose "No", please modify to "Yes".
+
+If you meant to withdraw your registration, please choose "withdraw" at the top of the registration details linked below.
+
+If the reconfirmation item is not changed to "Yes" by tomorrow the 6th January 15:00 CET, we will consider that you withdrew your registration.
+
+Thank you for your understanding and cooperation in advance.  
+
+You can view your registration details on this page:
+{link}
+
+Best regards
+Naoe Tatara, workshop host

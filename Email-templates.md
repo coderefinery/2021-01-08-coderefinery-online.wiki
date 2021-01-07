@@ -42,6 +42,70 @@ You can view your registration details on this page:
 Best regards
 Naoe Tatara, workshop host
 
+## Information to exercise leaders
+Dear {first_name}
+
+Thank you for signing up as an exercise leader at {event_name}.
+
+Here is some information to you as an exercise leader of this pilot workshop.
+Other information that apply to all the participants will be explained at the beginning of the workshop as well as in a separate email sent to all.
+
+
+**Background of this workshop and possible change in lesson material**
+
+​This workshop is a pilot workshop based on a lesson in the Carpentries lesson incubator (ref. https://carpentries.org/blog/2020/10/call-for-pilot-workshops-carpentries-incubator/). In our preparation phase, already we have suggested several big changes to fit broader audience than the author had targeted first. If you have already gone through the lesson material, you may find some changes are being made. If you also find anything in lesson materials to be improved during the workshop, please let us know, either in the collaborative note or in the debriefing after the workshop session. Of course it will be great if you could open an issue or, even better, send a PR to the lesson repository.
+
+**Quick overview of the workshop**
+
+According to the reconfirmation status, we will be in total 52 participants in the workshop including host and instructors. We will have totally 7 breakout rooms, and each breakout room has 1 (or in case of a team, all those registered) exercise leader and 6-7 learners. Most of them wrote their OS to use, but some who did not specify were distributed to different rooms. We will have 3 exercise sessions where we are divided into breakout rooms.
+
+**Time schedule and plan for exercises**
+
+Below is the approximate plan for the exercises in the workshop.
+
+9.45 - 10: 'Say hi to your breakout room friends', Creating , activating, deactivating exercises
+* https://carpentries-incubator.github.io/introduction-to-conda-for-data-scientists/02-working-with-environments/index.html
+* Creating a new environment
+* Activate an existing environment by name
+* Deactivate the active environment
+10.50 - 11.05: Installing packages, listing, deleting exercises
+* https://carpentries-incubator.github.io/introduction-to-conda-for-data-scientists/02-working-with-environments/index.html
+* Installing a package into a specific environment
+* Creating a new environment as a sub-directory within a project directory
+* Activate an existing environment by path
+* Listing the contents of a particular environment.
+* Delete an entire environment
+DEMO by the instructor:
+* Specifying channels when installing packages
+* ? Alternative syntax for installing packages from specific channels?
+12.05 - 12.20: Creating and building from yml exercise
+* https://carpentries-incubator.github.io/introduction-to-conda-for-data-scientists/03-sharing-environments/index.html
+* Create a new environment from a YAML file.
+* Add Dask to the environment to scale up your analytics
+
+**How we would use and not use break-out rooms**
+
+All exercise sessions are done in break-out rooms. There is no exercise that demands any collaboration (e.g., sharing GitHub repo, sending environment.yml to each other, etc.) and all are done individually. 
+
+We don't expect all the learners type along in the main-room, as all but a few commands will be repeated in the exercises in break-out room sessions. Therefore, primarily we will not use break-out room for helping out an individual during the main-room session.
+
+**What we would like to expect you in the break-out room sessions**
+
+Upon opening the breakout rooms, it will be great if you could briefly check if everyone understands which exercises to be done in the session and let learners start. Follow up the progress accordingly. 
+
+If anyone has any question, please discuss and try finding out how the learner could solve the problem. Screen sharing is possible, so use this function if necessary. 
+
+Of course, it is not necessary that exercise leader helps everything. It will be great if the other learners could be also involved in problem solving. Please try to make an inclusive and positive learning atmosphere where people can feel free to ask any question.
+
+All the solutions are implemented in the lesson material, but in case it does not work, please note them in the HackMD, a collaborative note we are going to use (details are given in another email sent to all). Also, use HackMD for asking for extra help to the instructors or more time to go through the exercises, if needed.
+
+
+**Useful reference**
+
+Although not everything is applicable, "Hints on breakout rooms, teams, and helping"(https://coderefinery.github.io/manuals/breakout-rooms-helping/) could be useful to take a look.
+
+
+
 # Learners
 ## Introduction to Conda for (Data) Scientists workshop: request for reconfirmation and completion of pre-workshop survey
 Dear {first_name},
@@ -125,3 +189,44 @@ You can view your registration details on this page:
 
 Best regards
 Naoe Tatara, workshop host
+
+## Zoom access information, the Carpentries Code of Conduct and some practicals
+Dear {first_name}
+
+{event_name} is approaching. Here is some practical information about tomorrow and request to you.
+
+**Zoom and request for renaming yourself** 
+
+Below, you will find Zoom room information to the {event_name}.
+- https:
+- Meeting ID: 
+- Passcode: 
+Access information by other means are provided at the bottom of this email.
+
+Upon entry to the Zoom meeting, please modify your name to "({room_number}) {first_name} {last_name}", so that the Zoom host can easily allocate you to a breakout room. If you are exercise leader, please add "L" after the room number.
+
+ex (learner). (4) Ola Nordmann
+ex (exercise leader). (4L) Kari Nordmann
+
+We will start the workshop at 9:00 CET sharp. The Zoom room opens at 8:30, so if you can, please join early, do whatever you need to do until 9:00, and be back to the Zoom room on time.
+
+**The Carpentries Code of Conduct**
+
+This workshop is the Carpentries event. Participation in this event mean that you accept to abide by the Carpentries Code of Conduct and accept the procedures by which any Code of Conduct incidents are resolved. Any form of behaviour to exclude, intimidate, or cause discomfort is a violation of the Code of Conduct.​ Please read the Carpentries Code of Conduct in detail here https://docs.carpentries.org/topic_folders/policies/code-of-conduct.html
+
+**Practicals during the workshop**
+
+1) Communication channel for questions: how to use a collaborative note on HackMD and Zoom chat 
+If you have fundamental questions regarding the contents during the main session, please use a collaborative note on HackMD (https://hackmd.io/@coderefinery/conda) to write a question. By clicking an pencil icon on the right-shoulder corner, you can go to edit mode. It is written in Markdown. New question should be always added at the bottom. 
+HackMD allows anonymous editing, and you don't have to write your name, either. So please feel free to write a question as others may also wonder about the same thing. Questions are monitored and answered by instructors and a part of exercise leaders asap. You are also welcome to join to answer to questions unanswered or add comments as well.
+On the other hand, if you encounter any technical problems with the workshop itself, such as too small volume of the sound, font size in the shared screen is too small, etc., please use Zoom's chat function for immediate communication. 
+
+2) Mute in the main room, turn on video in breakout room 
+In the main room sessions, please mute yourself. The workshop is not recorded, so feel free to have your video camera on in the main room as well.
+On the other hand, in the breakout room sessions, please turn on video camera and actively share your progress of the exercise and discuss issues you find with others as well. 
+
+ 
+We on the organizing team all look forward to seeing you tomorrow!
+
+
+- Other access information to join Zoom Meeting -
